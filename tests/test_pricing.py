@@ -1,6 +1,6 @@
 """Pricing tests. Expected values come from the project brief, section 4.
 
-Requirement IDs (see docs/test_design.md):
+Requirement IDs (also used in the report):
 P1 negative subtotal rejected, zero valid   P2 premium discount
 P3 coupon discount                          P4 discounts do not stack
 P5 free shipping threshold                  P6 shipping fees below threshold

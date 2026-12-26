@@ -49,6 +49,12 @@ def test_premium_flag_reaches_pricing(shop):
     assert shop.place("O1", "A", 2, 2000, premium=True) == 4100
 
 
+def test_flags_are_off_by_default(shop):
+    # Added after mutation round 1: mutant M28 (coupon=True default) survived.
+    # subtotal 4,000; no discount; standard shipping 1,000
+    assert shop.place("O1", "A", 2, 2000) == 5000
+
+
 def test_two_orders_are_independent(shop):
     shop.place("O1", "A", 2, 1000)
     shop.place("O2", "B", 1, 1000)
