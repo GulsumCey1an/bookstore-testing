@@ -1,0 +1,29 @@
+Fix D1
+diff --git a/bookstore/pricing.py b/bookstore/pricing.py
+index 350f3fe..4dc2037 100644
+--- a/bookstore/pricing.py
++++ b/bookstore/pricing.py
+@@ -1,7 +1,7 @@
+ def discount_rate(subtotal, premium, coupon):
+     if subtotal < 0:
+         raise ValueError('negative subtotal')
+-    if premium and subtotal > 10000:
++    if premium and subtotal >= 10000:
+         return 15
+     if premium:
+         return 10
+============================= test session starts =============================
+platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project
+configfile: pytest.ini
+plugins: cov-7.1.0
+collecting ... collected 5 items
+
+tests/test_pricing.py::test_premium_discount_boundary[0-10] PASSED       [ 20%]
+tests/test_pricing.py::test_premium_discount_boundary[1-10] PASSED       [ 40%]
+tests/test_pricing.py::test_premium_discount_boundary[9999-10] PASSED    [ 60%]
+tests/test_pricing.py::test_premium_discount_boundary[10000-15] PASSED   [ 80%]
+tests/test_pricing.py::test_premium_discount_boundary[10001-15] PASSED   [100%]
+
+============================== 5 passed in 0.03s ==============================
