@@ -1,4 +1,5 @@
-Fix D3
+043b2ca Fix D3: reject cancelling a shipped order
+
 diff --git a/bookstore/orders.py b/bookstore/orders.py
 index 81a58d6..1182a60 100644
 --- a/bookstore/orders.py
@@ -13,9 +14,9 @@ index 81a58d6..1182a60 100644
          self.stock[order['sku']] += order['quantity']
          order['status'] = 'CANCELLED'
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
 cachedir: .pytest_cache
-rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project
+rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\_run\d3
 configfile: pytest.ini
 plugins: cov-7.1.0
 collecting ... collected 4 items
@@ -25,4 +26,4 @@ tests/test_orders.py::test_terminal_states_reject_transitions[T4-cancel-shipped]
 tests/test_orders.py::test_terminal_states_reject_transitions[T5-ship-cancelled] PASSED [ 75%]
 tests/test_orders.py::test_terminal_states_reject_transitions[T6-cancel-cancelled] PASSED [100%]
 
-============================== 4 passed in 0.03s ==============================
+============================== 4 passed in 0.02s ==============================

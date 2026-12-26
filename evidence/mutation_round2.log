@@ -4,12 +4,12 @@ BASELINE starter: survived
 
 BASELINE expanded: survived
 ....................................................................     [100%]
-68 passed in 0.07s
+68 passed in 0.08s
 
 M01 bookstore/pricing.py:2 if subtotal < 0:  ->  if subtotal <= 0:
 starter: survived
 ..                                                                       [100%]
-2 passed in 0.02s
+2 passed in 0.01s
 
 M01 bookstore/pricing.py:2 if subtotal < 0:  ->  if subtotal <= 0:
 expanded: killed
@@ -17,14 +17,14 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_zero_subtotal_is_valid - ValueError: negat...
 FAILED tests/test_pricing.py::test_premium_discount_boundary[0-10] - ValueErr...
-2 failed, 66 passed in 0.08s
+2 failed, 66 passed in 0.10s
 
 M02 bookstore/pricing.py:2 if subtotal < 0:  ->  if subtotal >= 0:
 starter: killed
 .F                                                                       [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_starter.py::test_order_reduces_stock - ValueError: negative...
-1 failed, 1 passed in 0.01s
+1 failed, 1 passed in 0.02s
 
 M02 bookstore/pricing.py:2 if subtotal < 0:  ->  if subtotal >= 0:
 expanded: killed
@@ -71,7 +71,7 @@ FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - V...
 FAILED tests/test_starter.py::test_order_reduces_stock - ValueError: negative...
-41 failed, 27 passed in 0.12s
+41 failed, 27 passed in 0.15s
 
 M03 bookstore/pricing.py:2 if subtotal < 0:  ->  if subtotal < 1:
 starter: survived
@@ -84,7 +84,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_zero_subtotal_is_valid - ValueError: negat...
 FAILED tests/test_pricing.py::test_premium_discount_boundary[0-10] - ValueErr...
-2 failed, 66 passed in 0.07s
+2 failed, 66 passed in 0.09s
 
 M04 bookstore/pricing.py:4 if premium and subtotal >= 10000:  ->  if premium or subtotal >= 10000:
 starter: survived
@@ -106,7 +106,7 @@ FAILED tests/test_pricing.py::test_premium_discount_boundary[9999-10] - asser...
 FAILED tests/test_pricing.py::test_order_total[premium-no-stacking] - assert ...
 FAILED tests/test_pricing.py::test_order_total[coupon-free-shipping] - assert...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
-11 failed, 57 passed in 0.08s
+11 failed, 57 passed in 0.09s
 
 M05 bookstore/pricing.py:4 if premium and subtotal >= 10000:  ->  if premium and subtotal > 10000:
 starter: survived
@@ -118,7 +118,7 @@ expanded: killed
 ..........................................F.........................     [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_premium_discount_boundary[10000-15] - asse...
-1 failed, 67 passed in 0.06s
+1 failed, 67 passed in 0.10s
 
 M06 bookstore/pricing.py:4 if premium and subtotal >= 10000:  ->  if premium and subtotal < 10000:
 starter: survived
@@ -143,7 +143,7 @@ FAILED tests/test_pricing.py::test_order_total[premium-no-stacking] - assert ...
 FAILED tests/test_pricing.py::test_order_total[premium-high-rate] - assert 11...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-14 failed, 54 passed in 0.08s
+14 failed, 54 passed in 0.11s
 
 M07 bookstore/pricing.py:4 if premium and subtotal >= 10000:  ->  if premium and subtotal >= 10001:
 starter: survived
@@ -155,7 +155,7 @@ expanded: killed
 ..........................................F.........................     [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_premium_discount_boundary[10000-15] - asse...
-1 failed, 67 passed in 0.06s
+1 failed, 67 passed in 0.10s
 
 M08 bookstore/pricing.py:5 return 15  ->  return 16
 starter: survived
@@ -172,7 +172,7 @@ FAILED tests/test_pricing.py::test_premium_discount_boundary[10000-15] - asse...
 FAILED tests/test_pricing.py::test_premium_discount_boundary[10001-15] - asse...
 FAILED tests/test_pricing.py::test_order_total[premium-high-rate] - assert 10...
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-6 failed, 62 passed in 0.07s
+6 failed, 62 passed in 0.10s
 
 M09 bookstore/pricing.py:7 return 10  ->  return 11
 starter: survived
@@ -191,12 +191,12 @@ FAILED tests/test_pricing.py::test_premium_discount_boundary[1-10] - assert 1...
 FAILED tests/test_pricing.py::test_premium_discount_boundary[9999-10] - asser...
 FAILED tests/test_pricing.py::test_order_total[premium-no-stacking] - assert ...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
-8 failed, 60 passed in 0.08s
+8 failed, 60 passed in 0.11s
 
 M10 bookstore/pricing.py:9 return 5  ->  return 6
 starter: survived
 ..                                                                       [100%]
-2 passed in 0.02s
+2 passed in 0.01s
 
 M10 bookstore/pricing.py:9 return 5  ->  return 6
 expanded: killed
@@ -208,7 +208,7 @@ FAILED tests/test_pricing.py::test_discount_decision_table[D7] - assert 6 == 5
 FAILED tests/test_pricing.py::test_order_total[coupon-express] - assert 6200 ...
 FAILED tests/test_pricing.py::test_order_total[coupon-free-shipping] - assert...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[19-False-True-1019]
-6 failed, 62 passed in 0.08s
+6 failed, 62 passed in 0.09s
 
 M11 bookstore/pricing.py:10 return 0  ->  return 1
 starter: survived
@@ -224,12 +224,12 @@ FAILED tests/test_pricing.py::test_zero_subtotal_is_valid - assert 1 == 0
 FAILED tests/test_pricing.py::test_discount_decision_table[D4] - assert 1 == 0
 FAILED tests/test_pricing.py::test_discount_decision_table[D8] - assert 1 == 0
 FAILED tests/test_pricing.py::test_order_total[no-discount] - assert 5950 == ...
-5 failed, 63 passed in 0.08s
+5 failed, 63 passed in 0.10s
 
 M12 bookstore/pricing.py:14 if subtotal < 0:  ->  if subtotal <= 0:
 starter: survived
 ..                                                                       [100%]
-2 passed in 0.01s
+2 passed in 0.02s
 
 M12 bookstore/pricing.py:14 if subtotal < 0:  ->  if subtotal <= 0:
 expanded: killed
@@ -237,7 +237,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_zero_subtotal_is_valid - ValueError: negat...
 FAILED tests/test_pricing.py::test_free_shipping_boundary[0-1000] - ValueErro...
-2 failed, 66 passed in 0.08s
+2 failed, 66 passed in 0.11s
 
 M13 bookstore/pricing.py:14 if subtotal < 0:  ->  if subtotal >= 0:
 starter: killed
@@ -293,7 +293,7 @@ FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-Fals
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - V...
 FAILED tests/test_starter.py::test_standard_shipping - ValueError: negative s...
 FAILED tests/test_starter.py::test_order_reduces_stock - ValueError: negative...
-42 failed, 26 passed in 0.09s
+42 failed, 26 passed in 0.10s
 
 M14 bookstore/pricing.py:14 if subtotal < 0:  ->  if subtotal < 1:
 starter: survived
@@ -306,7 +306,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_zero_subtotal_is_valid - ValueError: negat...
 FAILED tests/test_pricing.py::test_free_shipping_boundary[0-1000] - ValueErro...
-2 failed, 66 passed in 0.05s
+2 failed, 66 passed in 0.08s
 
 M15 bookstore/pricing.py:16 if subtotal >= 15000:  ->  if subtotal > 15000:
 starter: survived
@@ -360,7 +360,7 @@ FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
 FAILED tests/test_starter.py::test_standard_shipping - assert 0 == 1000
-28 failed, 40 passed in 0.08s
+28 failed, 40 passed in 0.09s
 
 M17 bookstore/pricing.py:16 if subtotal >= 15000:  ->  if subtotal >= 15001:
 starter: survived
@@ -373,7 +373,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_pricing.py::test_free_shipping_boundary[15000-0] - assert 1...
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-2 failed, 66 passed in 0.05s
+2 failed, 66 passed in 0.06s
 
 M18 bookstore/pricing.py:17 return 0  ->  return 1
 starter: survived
@@ -392,7 +392,7 @@ FAILED tests/test_pricing.py::test_free_shipping_boundary[15000-0] - assert 1...
 FAILED tests/test_pricing.py::test_free_shipping_boundary[15001-0] - assert 1...
 FAILED tests/test_pricing.py::test_order_total[coupon-free-shipping] - assert...
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-8 failed, 60 passed in 0.06s
+8 failed, 60 passed in 0.07s
 
 M19 bookstore/pricing.py:19 return 500  ->  return 501
 starter: survived
@@ -409,7 +409,7 @@ FAILED tests/test_pricing.py::test_shipping_decision_table[S6] - assert 501 =...
 FAILED tests/test_pricing.py::test_order_total[premium-no-stacking] - assert ...
 FAILED tests/test_pricing.py::test_order_total[premium-high-rate] - assert 10...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
-6 failed, 62 passed in 0.07s
+6 failed, 62 passed in 0.08s
 
 M20 bookstore/pricing.py:21 return 1500  ->  return 1501
 starter: survived
@@ -447,7 +447,7 @@ FAILED tests/test_pricing.py::test_order_total[no-discount] - assert 6001 == ...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[19-False-True-1019]
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True-1019]
 FAILED tests/test_starter.py::test_standard_shipping - assert 1001 == 1000
-11 failed, 57 passed in 0.06s
+11 failed, 57 passed in 0.10s
 
 M22 bookstore/pricing.py:26 discount = subtotal * discount_rate(subtotal, premium, coupon) // 100  ->  discount = subtotal // discount_rate(subtotal, premium, coupon) // 100
 starter: killed
@@ -485,7 +485,7 @@ FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
 FAILED tests/test_starter.py::test_order_reduces_stock - ZeroDivisionError: i...
-25 failed, 43 passed in 0.07s
+25 failed, 43 passed in 0.08s
 
 M23 bookstore/pricing.py:26 discount = subtotal * discount_rate(subtotal, premium, coupon) // 100  ->  discount = subtotal * discount_rate(subtotal, premium, coupon) * 100
 starter: survived
@@ -506,7 +506,7 @@ FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[19-False-True
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True-1019]
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-10 failed, 58 passed in 0.06s
+10 failed, 58 passed in 0.09s
 
 M24 bookstore/pricing.py:26 discount = subtotal * discount_rate(subtotal, premium, coupon) // 100  ->  discount = subtotal * discount_rate(subtotal, premium, coupon) // 101
 starter: survived
@@ -526,7 +526,7 @@ FAILED tests/test_pricing.py::test_order_total[coupon-free-shipping] - assert...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True-1019]
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-9 failed, 59 passed in 0.06s
+9 failed, 59 passed in 0.07s
 
 M25 bookstore/pricing.py:27 return subtotal - discount + shipping_fee(subtotal, premium, express)  ->  return subtotal + discount + shipping_fee(subtotal, premium, express)
 starter: survived
@@ -546,7 +546,7 @@ FAILED tests/test_pricing.py::test_order_total[coupon-free-shipping] - assert...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True-1019]
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
 FAILED tests/test_pricing.py::test_shipping_uses_subtotal_before_discount - a...
-9 failed, 59 passed in 0.06s
+9 failed, 59 passed in 0.07s
 
 M26 bookstore/pricing.py:27 return subtotal - discount + shipping_fee(subtotal, premium, express)  ->  return subtotal - discount - shipping_fee(subtotal, premium, express)
 starter: survived
@@ -569,7 +569,7 @@ FAILED tests/test_pricing.py::test_order_total[premium-high-rate] - assert 97...
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[19-False-True-1019]
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[20-False-True-1019]
 FAILED tests/test_pricing.py::test_discount_amount_is_rounded_down[999-True-False-1400]
-12 failed, 56 passed in 0.06s
+12 failed, 56 passed in 0.07s
 
 M27 bookstore/orders.py:8 def place(self, order_id, sku, quantity, unit_price, premium=False,  ->  def place(self, order_id, sku, quantity, unit_price, premium=True,
 starter: survived
@@ -583,7 +583,7 @@ expanded: killed
 FAILED tests/test_orders.py::test_smallest_valid_unit_price - AssertionError:...
 FAILED tests/test_orders.py::test_order_details_are_stored - assert 4100 == 5300
 FAILED tests/test_orders.py::test_flags_are_off_by_default - AssertionError: ...
-3 failed, 65 passed in 0.05s
+3 failed, 65 passed in 0.09s
 
 M28 bookstore/orders.py:9 coupon=False, express=False):  ->  coupon=True, express=False):
 starter: survived
@@ -595,7 +595,7 @@ expanded: killed
 ......F.............................................................     [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_flags_are_off_by_default - AssertionError: ...
-1 failed, 67 passed in 0.06s
+1 failed, 67 passed in 0.07s
 
 M29 bookstore/orders.py:9 coupon=False, express=False):  ->  coupon=False, express=True):
 starter: survived
@@ -608,7 +608,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_smallest_valid_unit_price - AssertionError:...
 FAILED tests/test_orders.py::test_flags_are_off_by_default - AssertionError: ...
-2 failed, 66 passed in 0.05s
+2 failed, 66 passed in 0.07s
 
 M30 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock and quantity <= 0 or unit_price <= 0:
 starter: survived
@@ -621,7 +621,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_invalid_order_changes_nothing[unknown-sku]
 FAILED tests/test_orders.py::test_invalid_order_changes_nothing[quantity-zero]
-2 failed, 66 passed in 0.05s
+2 failed, 66 passed in 0.08s
 
 M31 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock or quantity < 0 or unit_price <= 0:
 starter: survived
@@ -633,7 +633,7 @@ expanded: killed
 .........F..........................................................     [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_invalid_order_changes_nothing[quantity-zero]
-1 failed, 67 passed in 0.05s
+1 failed, 67 passed in 0.08s
 
 M32 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock or quantity > 0 or unit_price <= 0:
 starter: killed
@@ -663,7 +663,7 @@ FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T4-cancel-s
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T5-ship-cancelled]
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T6-cancel-cancelled]
 FAILED tests/test_starter.py::test_order_reduces_stock - ValueError: invalid ...
-17 failed, 51 passed in 0.07s
+17 failed, 51 passed in 0.08s
 
 M33 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock or quantity <= 1 or unit_price <= 0:
 starter: survived
@@ -678,7 +678,7 @@ FAILED tests/test_orders.py::test_valid_quantity_is_accepted[1-4] - ValueErro...
 FAILED tests/test_orders.py::test_smallest_valid_unit_price - ValueError: inv...
 FAILED tests/test_orders.py::test_two_orders_are_independent - ValueError: in...
 FAILED tests/test_orders.py::test_duplicate_order_id_changes_nothing - ValueE...
-4 failed, 64 passed in 0.06s
+4 failed, 64 passed in 0.07s
 
 M34 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock or quantity <= 0 and unit_price <= 0:
 starter: survived
@@ -691,7 +691,7 @@ expanded: killed
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_invalid_order_changes_nothing[quantity-zero]
 FAILED tests/test_orders.py::test_invalid_order_changes_nothing[price-zero]
-2 failed, 66 passed in 0.05s
+2 failed, 66 passed in 0.07s
 
 M35 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock or quantity <= 0 or unit_price < 0:
 starter: survived
@@ -703,7 +703,7 @@ expanded: killed
 ...........F........................................................     [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_invalid_order_changes_nothing[price-zero]
-1 failed, 67 passed in 0.05s
+1 failed, 67 passed in 0.07s
 
 M36 bookstore/orders.py:12 if sku not in self.stock or quantity <= 0 or unit_price <= 0:  ->  if sku not in self.stock or quantity <= 0 or unit_price > 0:
 starter: killed
@@ -757,7 +757,7 @@ expanded: killed
 ..F.................................................................     [100%]
 =========================== short test summary info ===========================
 FAILED tests/test_orders.py::test_valid_quantity_is_accepted[5-0] - ValueErro...
-1 failed, 67 passed in 0.05s
+1 failed, 67 passed in 0.06s
 
 M39 bookstore/orders.py:14 if quantity > self.stock[sku]:  ->  if quantity <= self.stock[sku]:
 starter: killed
@@ -788,7 +788,7 @@ FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T4-cancel-s
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T5-ship-cancelled]
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T6-cancel-cancelled]
 FAILED tests/test_starter.py::test_order_reduces_stock - ValueError: insuffic...
-18 failed, 50 passed in 0.06s
+18 failed, 50 passed in 0.09s
 
 M40 bookstore/orders.py:16 total = order_total(quantity * unit_price, premium, coupon, express)  ->  total = order_total(quantity // unit_price, premium, coupon, express)
 starter: survived
@@ -802,7 +802,7 @@ expanded: killed
 FAILED tests/test_orders.py::test_order_details_are_stored - assert 1500 == 5300
 FAILED tests/test_orders.py::test_premium_flag_reaches_pricing - AssertionErr...
 FAILED tests/test_orders.py::test_flags_are_off_by_default - AssertionError: ...
-3 failed, 65 passed in 0.05s
+3 failed, 65 passed in 0.06s
 
 M41 bookstore/orders.py:17 self.stock[sku] -= quantity  ->  self.stock[sku] += quantity
 starter: killed
@@ -822,7 +822,7 @@ FAILED tests/test_orders.py::test_two_orders_are_independent - AssertionError...
 FAILED tests/test_orders.py::test_ship_placed_order - assert 7 == 3
 FAILED tests/test_orders.py::test_cancel_placed_order_restores_stock - assert...
 FAILED tests/test_starter.py::test_order_reduces_stock - assert 7 == 3
-7 failed, 61 passed in 0.06s
+7 failed, 61 passed in 0.07s
 
 M42 bookstore/orders.py:24 if order['status'] != 'PLACED':  ->  if order['status'] == 'PLACED':
 starter: survived
@@ -837,7 +837,7 @@ FAILED tests/test_orders.py::test_ship_placed_order - ValueError: invalid tra...
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T3-ship-shipped]
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T4-cancel-shipped]
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T5-ship-cancelled]
-4 failed, 64 passed in 0.05s
+4 failed, 64 passed in 0.06s
 
 M43 bookstore/orders.py:30 if order['status'] != 'PLACED':  ->  if order['status'] == 'PLACED':
 starter: survived

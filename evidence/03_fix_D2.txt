@@ -1,4 +1,5 @@
-Fix D2
+61d18f0 Fix D2: allow ordering exactly the available stock
+
 diff --git a/bookstore/orders.py b/bookstore/orders.py
 index e5048b5..81a58d6 100644
 --- a/bookstore/orders.py
@@ -13,9 +14,9 @@ index e5048b5..81a58d6 100644
          total = order_total(quantity * unit_price, premium, coupon, express)
          self.stock[sku] -= quantity
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
 cachedir: .pytest_cache
-rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project
+rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\_run\d2
 configfile: pytest.ini
 plugins: cov-7.1.0
 collecting ... collected 3 items
@@ -24,4 +25,4 @@ tests/test_orders.py::test_valid_quantity_is_accepted[1-4] PASSED        [ 33%]
 tests/test_orders.py::test_valid_quantity_is_accepted[4-1] PASSED        [ 66%]
 tests/test_orders.py::test_valid_quantity_is_accepted[5-0] PASSED        [100%]
 
-============================== 3 passed in 0.03s ==============================
+============================== 3 passed in 0.02s ==============================

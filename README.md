@@ -19,3 +19,5 @@ Run from this directory. The mutation and flaky scripts use temporary copies or 
 - `flaky_demo/`: order-dependent test before and after its repair; not part of the final suite (`pytest.ini` limits collection to `tests/`)
 - `evidence/`: terminal outputs, coverage reports, mutation tables and logs
 - Git tags: `baseline` (original code), `tests-before-fixes` (3 failing tests), `corrected-v1` (all defects fixed)
+
+To repeat mutation round 1, use the `corrected-v1` tests (67 tests) with `tools/run_mutations.py` from the final version. The result is saved as `evidence/mutation_LABEL.csv`.

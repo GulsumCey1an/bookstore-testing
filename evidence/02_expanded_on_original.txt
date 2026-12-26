@@ -1,7 +1,8 @@
+Python 3.12.10
 ============================= test session starts =============================
-platform win32 -- Python 3.13.0, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
+platform win32 -- Python 3.12.10, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project\.venv\Scripts\python.exe
 cachedir: .pytest_cache
-rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\bookstore_project
+rootdir: C:\Users\GULSUM\Desktop\Dersler\1-Software-Testing\_run\before_fixes
 configfile: pytest.ini
 testpaths: tests
 plugins: cov-7.1.0
@@ -78,7 +79,7 @@ tests/test_starter.py::test_order_reduces_stock PASSED                   [100%]
 ================================== FAILURES ===================================
 ____________________ test_valid_quantity_is_accepted[5-0] _____________________
 
-shop = <bookstore.orders.Bookstore object at 0x000001CCFAD88CD0>, quantity = 5
+shop = <bookstore.orders.Bookstore object at 0x000002459F18FD40>, quantity = 5
 remaining = 0
 
     @pytest.mark.parametrize("quantity, remaining", [(1, 4), (4, 1), (5, 0)])
@@ -88,7 +89,7 @@ remaining = 0
 tests\test_orders.py:29: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 
-self = <bookstore.orders.Bookstore object at 0x000001CCFAD88CD0>
+self = <bookstore.orders.Bookstore object at 0x000002459F18FD40>
 order_id = 'O1', sku = 'A', quantity = 5, unit_price = 1000, premium = False
 coupon = False, express = False
 
@@ -105,7 +106,7 @@ E           ValueError: insufficient stock
 bookstore\orders.py:15: ValueError
 _________ test_terminal_states_reject_transitions[T4-cancel-shipped] __________
 
-shop = <bookstore.orders.Bookstore object at 0x000001CCFCDBA8E0>, first = 'ship'
+shop = <bookstore.orders.Bookstore object at 0x000002459F191280>, first = 'ship'
 second = 'cancel'
 
     @pytest.mark.parametrize("first, second", [
@@ -140,4 +141,4 @@ tests\test_pricing.py:52: AssertionError
 FAILED tests/test_orders.py::test_valid_quantity_is_accepted[5-0] - ValueErro...
 FAILED tests/test_orders.py::test_terminal_states_reject_transitions[T4-cancel-shipped]
 FAILED tests/test_pricing.py::test_premium_discount_boundary[10000-15] - asse...
-======================== 3 failed, 64 passed in 0.10s =========================
+======================== 3 failed, 64 passed in 0.11s =========================
